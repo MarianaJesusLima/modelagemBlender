@@ -1,13 +1,9 @@
-# Instruções de utilização
+# Arquivos do projeto
 
-Caso seu grupo desenvolva uma solução, vocês deverão apresentar nesta seção, todo o detalhamento para utilização/execução da mesma.
+Esta pasta contém os arquivos fontes editáveis, modelos 3D e texturas utilizados no desenvolvimento da cena de animação por captura de movimento.
 
-## Instalação do Site
+## Arquivos Disponíveis
 
-O site em HTML/CSS/JS é um projeto estático, logo pode ser utilizado tanto em servidores...
-
-## Histórico de versões
-
-### [0.1.0] - DD/MM/AA
-#### Adicionado
-- Adicionado ...
+* **`will.blend`:** Projeto principal do Blender contendo a cena montada, iluminação, animação de câmera, plano de piso e o personagem animado.
+* **`markerlessMotion_will.glb`:** Malha 3D texturizada do avatar (*Avaturn*) com o esqueleto e os quadros-chave (*keyframes*) de movimento gerados via IA no *DeepMotion*.
+* **`mamao.jpg`:** Textura utilizada no plano de piso da cena.
